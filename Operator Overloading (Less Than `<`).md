@@ -37,11 +37,11 @@ class A:
             return "ob2 is less than ob1"
 
 
-# Create objects
+
 ob1 = A(2)
 ob2 = A(3)
 
-# Overload the less than operator
+
 print(ob1 < ob2)
 ```
 
